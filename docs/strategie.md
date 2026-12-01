@@ -500,3 +500,14 @@ Constat nouveau (la prédiction du 29 novembre s’est réalisée ; pas une nouv
 | Le port quotidien reste la fuite | Quarante-et-une PR, même contrat 302 tokens ; un jour manqué n’a rien fusionné | Revue « kit stable » ; contrat `AGENTS.md` inchangé |
 
 Levier propriétaire unique désormais : fusionner **une** PR (#41, #40, #39, #38, #37, #36, #35, #34, #33, #32, #31, #30, #29, #28, #27, #26, #25, #24, #23, #22, #21, #20, #19, #18, #17, #16, #15, #14, #13, #12, #11, #10, #9, #8, #7, #6, #5, #4, #3 ou #1), fermer la #2, restreindre le cron. Un 42e port n’ajoutera aucun levier.
+
+## 46. Addendum 2026-12-01
+
+Constat nouveau (la prédiction du 30 novembre s’est réalisée ; pas une nouvelle stratégie) :
+
+| Fuite observée | Preuve | Correction de ce run |
+| --- | --- | --- |
+| Kit toujours hors de `main` au 43e jour | `main` = `README.md` ; PR #1 à #42 encore ouvertes ; 30 octobre sans port | Porter le kit #42, ne pas en inventer un quarante-troisième |
+| Le port quotidien reste la fuite | Quarante-deux PR, même contrat 302 tokens ; un jour manqué n’a rien fusionné | Revue « kit stable » ; contrat `AGENTS.md` inchangé |
+
+Levier propriétaire unique désormais : fusionner **une** PR (#42, #41, #40, #39, #38, #37, #36, #35, #34, #33, #32, #31, #30, #29, #28, #27, #26, #25, #24, #23, #22, #21, #20, #19, #18, #17, #16, #15, #14, #13, #12, #11, #10, #9, #8, #7, #6, #5, #4, #3 ou #1), fermer la #2, restreindre le cron. Un 43e port n’ajoutera aucun levier.
