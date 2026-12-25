@@ -764,3 +764,14 @@ Constat nouveau (la prédiction du 23 décembre s’est réalisée ; pas une nou
 | Le port quotidien reste la fuite | Soixante-cinq PR, même contrat 302 tokens ; un jour manqué n’a rien fusionné | Revue « kit stable » ; contrat `AGENTS.md` inchangé |
 
 Levier propriétaire unique désormais : fusionner **une** PR (#65, #64, #63, #62, #61, #60, #59, #58, #57, #56, #55, #54, #53, #52, #51, #50, #49, #48, #47, #46, #45, #44, #43, #42, #41, #40, #39, #38, #37, #36, #35, #34, #33, #32, #31, #30, #29, #28, #27, #26, #25, #24, #23, #22, #21, #20, #19, #18, #17, #16, #15, #14, #13, #12, #11, #10, #9, #8, #7, #6, #5, #4, #3 ou #1), fermer la #2, restreindre le cron. Un 66e port n’ajoutera aucun levier.
+
+## 70. Addendum 2026-12-25
+
+Constat nouveau (la prédiction du 24 décembre s’est réalisée ; pas une nouvelle stratégie) :
+
+| Fuite observée | Preuve | Correction de ce run |
+| --- | --- | --- |
+| Kit toujours hors de `main` au 67e jour | `main` = `README.md` ; PR #1 à #66 encore ouvertes ; 30 octobre sans port | Porter le kit #66, ne pas en inventer un soixante-septième |
+| Le port quotidien reste la fuite | Soixante-six PR, même contrat 302 tokens ; un jour manqué n’a rien fusionné | Revue « kit stable » ; contrat `AGENTS.md` inchangé |
+
+Levier propriétaire unique désormais : fusionner **une** PR (#66, #65, #64, #63, #62, #61, #60, #59, #58, #57, #56, #55, #54, #53, #52, #51, #50, #49, #48, #47, #46, #45, #44, #43, #42, #41, #40, #39, #38, #37, #36, #35, #34, #33, #32, #31, #30, #29, #28, #27, #26, #25, #24, #23, #22, #21, #20, #19, #18, #17, #16, #15, #14, #13, #12, #11, #10, #9, #8, #7, #6, #5, #4, #3 ou #1), fermer la #2, restreindre le cron. Un 67e port n’ajoutera aucun levier.
